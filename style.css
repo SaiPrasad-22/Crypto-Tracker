@@ -1,0 +1,86 @@
+    body {
+    background: black;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.main-container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    background: rgba(20,20,20, 0.89);
+    box-shadow: 0 0 35px 10px rgba(0,0,0,0.6);
+    border-radius: 18px;
+    padding: 25px 18px 30px 18px;
+    backdrop-filter: blur(7px);
+}
+
+.controls {
+    margin-bottom: 18px;
+}
+
+#search-input {
+    padding: 7px 10px;
+    border-radius: 5px;
+    border: none;
+    background: white;
+    color: black;
+    margin-right: 5px;
+}
+#search-btn {
+    padding: 7px 15px;
+    border-radius: 5px;
+    background: yellow;
+    color: black;
+    border: none;
+    margin-right: 5px;
+}
+#sort-mktcap-btn {
+    padding: 7px 15px;
+    border-radius: 5px;
+    background: yellow;
+    color: black;
+    border: none;
+    margin-right: 5px;
+}
+#sort-percentage-btn {
+    padding: 7px 15px;
+    border-radius: 5px;
+    background: yellow;
+    color: black;
+    border: none;
+}
+
+#crypto-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: black;
+}
+
+#crypto-table th {
+    background: black;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    border-bottom: 1px solid lightgrey;
+    border-top: 1px solid lightgrey;
+    border-left: 1px solid lightgrey;
+    border-right: 1px solid lightgrey;    
+}
+
+#crypto-table td {
+    padding: 10px;
+    border-bottom: 1px solid lightgrey;
+    border-left: 1px solid lightgrey;
+    border-right: 1px solid lightgrey;
+    color: white;
+    background: black;
+}
+
+#crypto-table img {
+    width: 23px;
+    height: 23px;
+    margin-right: 5px;
+    vertical-align: middle;
+}
